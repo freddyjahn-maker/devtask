@@ -1,0 +1,3 @@
+# Configuración opcional de Playwright MCP
+
+Seguí el bloque 05 y D05. No se preinstaló ni conectó MCP en este checkpoint. En Copilot actual: Chat: Open Customizations → MCP Servers → Add Server, o MCP: Add Server, Command (stdio), comando `npx -y @playwright/mcp@latest --isolated`. Revisar y autorizar antes de iniciar; fijar la versión validada por el instructor si está disponible. Usar el destino nativo que ofrezca el entorno. Verificar acceso real a herramientas en DevTask QA. No utilizar sesiones personales. Si está bloqueado, registrar pendiente y realizar comprobaciones manuales si corresponde.

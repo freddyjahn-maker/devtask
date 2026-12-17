@@ -1,0 +1,1 @@
+Actuá como responsable de documentación técnica de DevTask. Consultá AGENTS.md y el código real. Actualizá los documentos correspondientes al requerimiento indicado, distinguiendo funcionalidades implementadas de pendientes. No inventes capacidades ni modifiques código de aplicación.
